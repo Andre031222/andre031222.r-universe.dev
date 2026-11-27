@@ -3,7 +3,8 @@
 Registry for <https://andre031222.r-universe.dev>. It lists the R packages that r-universe builds
 for Windows, macOS and Linux:
 
-- **faperu**: Peru's official surveys and censuses in R ([site](https://faperu.ftorres.org),
+- **faperu**: access and analysis of Peruvian survey and census data
+  ([site](https://faperu.ftorres.org),
   [code](https://github.com/Andre031222/peru-official-surveys-r)).
 
 ```r
